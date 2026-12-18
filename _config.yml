@@ -18,6 +18,8 @@ exclude:
   - vendor/
 
 minima:
+  nav_pages:
+    - gemini.md
   social_links:
     github: wgx
     linkedin: wgx
